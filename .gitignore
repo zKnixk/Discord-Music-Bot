@@ -1,0 +1,13 @@
+# Entornos y secretos
+.env
+.cache/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Binarios y ejecutables (cada usuario debe descargar el suyo según su sistema operativo)
+ffmpeg.exe
+
+# Memoria local (evita que se sobreescriban los datos del servidor cada vez que se actualiza el código)
+memoria_bot.json
